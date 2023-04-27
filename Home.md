@@ -51,6 +51,31 @@ Set the color of the dragon glow set "RANDOM" to choose a random color
 "AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                                                                       
 * > `glow-color: RANDOM`
   
 
@@ -75,5 +100,5 @@ It will show Yes, if the event is active or show No if the event has not started
 * `%thedragon_state_active%`
 
 Placeholder to get the top 3 in damage
-* `top_[1-3]_damage`
-* `top_[1-3]_name`
+* `%top_[1-3]_damage%`
+* `%top_[1-3]_name%`
