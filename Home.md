@@ -1,7 +1,6 @@
 ![](https://i.ibb.co/YcM6VjX/ASd123.png)
 
 
-***
 
 ### **Feactures**
 
@@ -268,5 +267,17 @@ MESSAGES:
       - '[broadcast] &8████████'
       - '[command] tu comando aquí'
 ```
+
+***
+### **bStats**
+
+![](https://bstats.org/signatures/bukkit/TheDragon.svg)
+
+***
+
+### **Support**
+
+DISCORD SUPPORT:
+https://discord.gg/JQrhDqhVrw
 
 ***
