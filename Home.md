@@ -3,7 +3,7 @@
 
 
 
-### _**FEACTURES**_
+### **Feactures**
 
 * **✔** CUSTOM LIFE
 * **✔** CUSTOM NAME
@@ -23,7 +23,7 @@
 * **✔** INCREASES THE DAMAGE DEALT BY THE DRAGON TO THE PLAYER
 
 
-### **COMMANDS**
+### **Commands**
 Este es el permiso para que puedas usar todos los comandos como administrador.
 (thedragon.*)​
 
@@ -51,35 +51,11 @@ Set the color of the dragon glow set "RANDOM" to choose a random color
 "AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                                                                                                                                                                                                                                       
+                                                                                                                                                                                                                     
 * > `glow-color: RANDOM`
   
 
-### **PLACEHOLDERS**
+### **Placeholders**
 The plugin has support with placeholder api so I can display a missing time counter for the next event I schedule
 as a daily or weekly task.
 
@@ -102,3 +78,5 @@ It will show Yes, if the event is active or show No if the event has not started
 Placeholder to get the top 3 in damage
 * `%top_[1-3]_damage%`
 * `%top_[1-3]_name%`
+
+### **CONFIG.yml**
