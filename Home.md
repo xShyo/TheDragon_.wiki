@@ -27,7 +27,7 @@
 Este es el permiso para que puedas usar todos los comandos como administrador.
 (thedragon.*)​
 
-### **BASIC COMMANDS**
+**BASIC COMMANDS**
 
 * /jdragon help - check the help command with the command list (thedragon.help)
 * /jdragon spawn - force spawn of a dragon (thedragon.spawn)
@@ -36,7 +36,7 @@ Este es el permiso para que puedas usar todos los comandos como administrador.
 
 
 
-### **SETUP COMMANDS​**
+**SETUP COMMANDS​**
 
 * /jdragon setup name - set the dragon name without opening the .yml files. (thedragon.setup.name)
 * /jdragon setup crystals - set respawn crystals to generate the dragon. thedragon.setup.crystals
@@ -64,4 +64,4 @@ New placeholders if you want to get some specific time data.
 * `%thedragon_time:seconds%`
 
 It will show Yes, if the event is active or show No if the event has not started yet
-%thedragon_state_active%
+* `%thedragon_state_active%`
