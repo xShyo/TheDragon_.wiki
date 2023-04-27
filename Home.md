@@ -42,8 +42,15 @@ Este es el permiso para que puedas usar todos los comandos como administrador.
 * /jdragon setup crystals - set respawn crystals to generate the dragon. thedragon.setup.crystals
 * /jdragon setup health - set max dragon lifetime. (thedragon.setup.health)
 * /jdragon setup xp - set the exp drop using the command (thedragon.setup.xp)
+
+
 * /jdragon setup glow - set dragon's glow to true or false (thedragon.setup.glow)
 * /jdragon setup glowcolor (value) - Added new command to set glow color (thedragon.setup.glowcolor)​
+
+#Set the color of the dragon glow set "RANDOM" to choose a random color
+# "AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
+  `glow-color: RANDOM`
+  
 
 
 ### **PLACEHOLDERS**
