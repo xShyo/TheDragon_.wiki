@@ -1,7 +1,7 @@
 ![](https://i.ibb.co/YcM6VjX/ASd123.png)
 
 
-
+***
 
 ### **Feactures**
 
@@ -22,6 +22,7 @@
 * **✔** INCREASES THE SPEED OF THE DRAGON
 * **✔** INCREASES THE DAMAGE DEALT BY THE DRAGON TO THE PLAYER
 
+***
 
 ### **Commands**
 Este es el permiso para que puedas usar todos los comandos como administrador.
@@ -54,6 +55,7 @@ Set the color of the dragon glow set "RANDOM" to choose a random color
                                                                                                                                                                                                                      
 * > `glow-color: RANDOM`
   
+***
 
 ### **Placeholders**
 The plugin has support with placeholder api so I can display a missing time counter for the next event I schedule
@@ -79,4 +81,10 @@ Placeholder to get the top 3 in damage
 * `%top_[1-3]_damage%`
 * `%top_[1-3]_name%`
 
-### **CONFIG.yml**
+***
+
+### **Config.yml**
+
+
+
+***
