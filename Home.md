@@ -49,7 +49,7 @@ Este es el permiso para que puedas usar todos los comandos como administrador.
 
 Set the color of the dragon glow set "RANDOM" to choose a random color
 "AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
-`glow-color: RANDOM`
+> `glow-color: RANDOM`
   
 
 
