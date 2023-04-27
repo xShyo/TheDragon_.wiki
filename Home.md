@@ -65,3 +65,7 @@ New placeholders if you want to get some specific time data.
 
 It will show Yes, if the event is active or show No if the event has not started yet
 * `%thedragon_state_active%`
+
+Placeholder to get the top 3 in damage
+* `top_[1-3]_damage`
+* `top_[1-3]_name`
