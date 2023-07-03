@@ -55,6 +55,28 @@ dragon-data:
 
 ***
 
+### **Record, Current Damage & Position**
+
+* **✔** Also the possibility of knowing who gave the final blow
+
+* **✔** Implemented the option to get your generated damage, if your record was broken or not, you can also choose the potion you were left in.
+
+* **✔** You can enable or disable this option by removing or adding the following to your messages.yml
+
+```yml
+  EVENTS:
+    DEATH:
+      - '[broadcast] <CENTER> &e<prefix><killer> &7dio el golpe final.</CENTER>' #Final Kill
+      - '[PersonalStats] <CENTER> &eTu Daño: &a<playerdamage> &f<state> &7<position> </CENTER>' #Stats
+```
+
+
+![](https://i.ibb.co/nz033wH/image.png)
+
+![](https://i.ibb.co/NSHT5zT/2.png)
+
+***
+
 ### **End Portal Setup**
 
 Configure the Final Crystals using 
