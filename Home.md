@@ -223,6 +223,7 @@ Placeholder to get the top 3 in damage
 ### **Config.yml**
 
 ```yml
+
 rewards:
   #If you want to give rewards only to the top 1, delete the others from the configuration
   1:
@@ -292,6 +293,27 @@ dragon-data:
     # SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY
     # time: '18:40:00 SATURDAY'
   advanced:
+    #Sistema de Crystales
+    end-crystal:
+      #Habilita o deshabilita esta opción por completo.
+      enabled: true
+      #Enviar los mensajes cuando un end crystal es destruido o respawneado
+      send-message: true
+      #Los End Crystal deben respawnear, configure en false, para no hacerlo
+      respawning: true
+      #Tiempo en ticks antes de volver a spawnear el End Crystal una vez haya explotad.
+      respawning-delay: 1700
+      #veces maximas en las que un endcrystal debe ser espawneado
+      max-respawning-times: 1
+      #Los End Crystal generados, deben ser indestructibles cuando se genera el dragon?
+      #Configure en true para hacerlos invencibles, se recomienda si no tiene proteccion en el mundo.
+      #Configure en false no no hacerlos invencibles
+      invincible: true
+      sending:
+        - "[message] Has roto un end crystal!"
+        - "[command] eco give <player> 1000"
+        - "[player] commandhere"
+        - '[giveitem] thedragon;item;1'
     #This will prevent End-Gateways from spawning once the dragon dies.
     end-gateway-create-portal: true
     #This option allows you to generate the custom dragon if the end crystals are placed.
@@ -332,9 +354,9 @@ MESSAGES:
     HOURS: " horas, "
     DAYS: " días, "
     PLAYERSTATS:
-      NONEWRECORD: "&7&l(NO NEW RECORD)"
-      NEWRECORD: "&d&l(NEW RECORD!)"
-      POSITION: "&7(Position #<position>)"
+      NONEWRECORD: "&7&l(SIN RECORD)"
+      NEWRECORD: "&d&l(NUEVO RECORD!)"
+      POSITION: "&7(Posición #<position>)"
   COMMANDS:
     NOPERMS: '&cNo tienes permisos. &4<permission>'
     NOPERMS_LOGGER: '&4<player> &cno tiene el permiso: &4<permission>'
@@ -351,6 +373,7 @@ MESSAGES:
     HELP:
       - "&e&lCOMANDOS BASICOS"
       - "&7"
+      - "&8 » &b/jdragon info &8- &fRevisa la infomación del dragon"
       - "&8 » &b/jdragon spawn &8- &fForza el spawn del dragon"
       - "&8 » &b/jdragon cancel &8- &fCancela el dragon en curso"
       - "&8 » &b/jdragon reload &8- &frecarga la configuracion "
@@ -419,6 +442,12 @@ MESSAGES:
       COLOR: PURPLE
       STYLE: SOLID
   EVENTS:
+    END_CRYSTAL_EXPLOTING:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP;1;1"
+      - '[broadcast] &5 ۵ &7<prefix><player> &ddestruyó un &5Cristal del End&d!'
+    END_CRYSTAL_RESPAWN:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP;1;1"
+      - '[broadcast] &5 ۵ &d¡Ha reaparecido un &5Cristal del End!'
     SPAWNING:
       - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP;1;1"
       - '[broadcast] &5&lDRAGON &8| &fUn dragón aparecerá en &5/warp end&f en &a<time> '
@@ -457,6 +486,7 @@ MESSAGES:
       - '[broadcast] &8██&0██&5█&0█&8██ &8  &6al dragon y ganar recompensas.'
       - '[broadcast] &8████████'
       - '[command] tu comando aquí'
+
 
 ```
 
