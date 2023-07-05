@@ -199,11 +199,17 @@ The plugin has support with placeholder api so I can display a missing time coun
 as a daily or weekly task.
 
 In this placeholder you can get the countdown to the next event.
-* `%thedragon_time%`
+* `%thedragon_time%` | 
 
 The next placeholder you can get the status of the dragon and the configuration of the task, whether daily, weekly or monthly.
 * `%thedragon_<type>_state%`
 Type = dragon or time
+
+In this placeholder you can see your top damage, stored in the sqlite.
+* `%thedragon_player_damage%`
+
+In this placeholder you can see your current damage generated to the dragon, this is reset every time the dragon dies.
+* `%thedragon_player_currentdamage%`
 
 New placeholders if you want to get some specific time data.
 * `%thedragon_time:days%`
