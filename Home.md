@@ -66,8 +66,8 @@ dragon-data:
 ```yml
   EVENTS:
     DEATH:
-      - '[broadcast] <CENTER> &e<prefix><killer> &7dio el golpe final.</CENTER>' #Final Kill
-      - '[PersonalStats] <CENTER> &eTu Daño: &a<playerdamage> &f<state> &7<position> </CENTER>' #Stats
+      - '[broadcast] <CENTER> &e<killer> &7dio el golpe final.</CENTER>' #Final Kill
+      - '[PersonalStats] <CENTER> &eTu Daño: &a<prefix><playerdamage> &f<state> &7<position> </CENTER>' #Stats
 ```
 
 
