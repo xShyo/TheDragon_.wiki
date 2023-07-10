@@ -159,38 +159,6 @@ rewards:
 
 ```
 
-***
-
-### **Commands**
-Este es el permiso para que puedas usar todos los comandos como administrador.
-(thedragon.*)​
-
-**BASIC COMMANDS**
-
-* /jdragon help - check the help command with the command list (thedragon.help)
-* /jdragon spawn - force spawn of a dragon (thedragon.spawn)
-* /jdragon reload - reload plugin configuration (thedragon.reload)
-* /jdragon cancel - force dragon cancel if dragon is running. (thedragon.cancel)​
-* /jdragon info - force dragon cancel if dragon is running. (thedragon.info)​
-
-
-**SETUP COMMANDS​**
-
-* /jdragon setup name - set the dragon name without opening the .yml files. (thedragon.setup.name)
-* /jdragon setup crystals - set respawn crystals to generate the dragon. thedragon.setup.crystals
-* /jdragon setup health - set max dragon lifetime. (thedragon.setup.health)
-* /jdragon setup xp - set the exp drop using the command (thedragon.setup.xp)
-
-
-* /jdragon setup glow - set dragon's glow to true or false (thedragon.setup.glow)
-* /jdragon setup glowcolor (value) - Added new command to set glow color (thedragon.setup.glowcolor)​
-
-Set the color of the dragon glow set "RANDOM" to choose a random color
-"AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
-
-
-                                                                                                                                                                                                                     
-* > `glow-color: RANDOM`
   
 ***
 
