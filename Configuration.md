@@ -1,6 +1,6 @@
 
 
-### **Scheduled Tasks Configuration**
+## **Scheduled Tasks Configuration**
 
 You can set the schedules to Daily, Weekly, Biweekly, Monthly, etc. 
 
@@ -32,7 +32,7 @@ dragon-data:
 
 ***
 
-### **Record, Current Damage & Position**
+## **Record, Current Damage & Position**
 
 * **✔** Also the possibility of knowing who gave the final blow
 
@@ -54,7 +54,7 @@ dragon-data:
 
 ***
 
-### **End Portal Setup**
+## **End Portal Setup**
 
 Configure the Final Crystals using 
 * /jdragon setup crystals 1
@@ -70,7 +70,7 @@ These should be configured in the portal as follows
 
 ***
 
-### **Disable End GateWay**
+## **Disable End GateWay**
 
 To disable the End GateWays you can disable the function in the settings 
 
@@ -84,7 +84,7 @@ To disable the End GateWays you can disable the function in the settings
 
 ***
 
-### **More rewards**
+## **More rewards**
 
 
 You can now configure more than 3 rewards, all configured rewards will be displayed when the dragon dies. 
@@ -139,7 +139,7 @@ rewards:
   
 ***
 
-### **Config.yml**
+## **Config.yml**
 
 ```yml
 
@@ -262,7 +262,7 @@ dragon-data:
 
 ```
 
-### **Messages.yml**
+## **Messages.yml**
 
 ```yml
 MESSAGES:
