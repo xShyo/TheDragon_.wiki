@@ -1,15 +1,19 @@
 | Placeholder     | Description  |
 |--------------------|------------|
-| %thedragon_time%             | In this placeholder you can get the countdown to the next event.       |
-| %thedragon_<type>_state%            | The next placeholder you can get the status of the dragon and the configuration of the task, whether daily, weekly or monthly.    |
-| %thedragon_player_damage%              | In this placeholder you can see your top damage, stored in the sqlite.       |
-| %thedragon_player_currentdamage%              | In this placeholder you can see your current damage generated to the dragon, this is reset every time the dragon dies.       |
-| %thedragon_top_[1-3]_name%              | Placeholder to get the top 3 in damage       |
-| %thedragon_top_[1-3]_damage%              | Placeholder to get the top 3 in damage       |
-| %thedragon_state_active%             | It will show Yes, if the event is active or show No if the event has not started yet       |
+| %thedragon_time%             | This placeholder returns the countdown to the next event.       |
+| %thedragon_<type>_state%            | This placeholder provides the status of the dragon and the task configuration, whether daily, weekly, or monthly.   
+ |
+| %thedragon_player_damage%              | This placeholder displays your top damage, stored in SQLite.       |
+| %thedragon_player_currentdamage%              | This placeholder shows your current damage generated to the dragon, which is reset every time the dragon dies.       |
+| %thedragon_top_[1-3]_name%              | Placeholder to retrieve the name of the top 3 in damage.       |
+| %thedragon_top_[1-3]_damage%              | Placeholder to retrieve the damage of the top 3.       |
+| %thedragon_state_active%             | It will display "Yes" if the event is active or "No" if the event has not started yet.       |
+
+
+
+| Placeholder Time    | Description  |
 |--------------------|------------|
-| Placeholder Time  |
-| %thedragon_time:days%             | In this placeholder you can get the countdown to the next event.       |
-| %thedragon_time:hours%             | In this placeholder you can get the countdown to the next event.       |
-| %thedragon_time:minutes%             | In this placeholder you can get the countdown to the next event.       |
-| %thedragon_time:seconds%             | In this placeholder you can get the countdown to the next event.       |
+| %thedragon_time:days%             | This placeholder will only give you the remaining days.        |
+| %thedragon_time:hours%             | This placeholder will only give you the remaining hours.        |
+| %thedragon_time:minutes%             | This placeholder will only give you the remaining minutes.        |
+| %thedragon_time:seconds%             | This placeholder will only give you the remaining seconds.       |
