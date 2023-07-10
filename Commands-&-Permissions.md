@@ -4,7 +4,7 @@
 This page contains all of the commands and permissions for TheDragon.
 The commands are divided into 3 sections, basic, setup, item.
 
-### This is the permission for you to use all commands as administrator. (thedragon.*)
+**This is the permission for you to use all commands as administrator. (thedragon.*)**
 
 
 ## Commands Basics
