@@ -194,38 +194,6 @@ Set the color of the dragon glow set "RANDOM" to choose a random color
   
 ***
 
-### **Placeholders**
-The plugin has support with placeholder api so I can display a missing time counter for the next event I schedule
-as a daily or weekly task.
-
-In this placeholder you can get the countdown to the next event.
-* `%thedragon_time%` | 
-
-The next placeholder you can get the status of the dragon and the configuration of the task, whether daily, weekly or monthly.
-* `%thedragon_<type>_state%`
-Type = dragon or time
-
-In this placeholder you can see your top damage, stored in the sqlite.
-* `%thedragon_player_damage%`
-
-In this placeholder you can see your current damage generated to the dragon, this is reset every time the dragon dies.
-* `%thedragon_player_currentdamage%`
-
-New placeholders if you want to get some specific time data.
-* `%thedragon_time:days%`
-* `%thedragon_time:hours%`
-* `%thedragon_time:minutes%`
-* `%thedragon_time:seconds%`
-
-It will show Yes, if the event is active or show No if the event has not started yet
-* `%thedragon_state_active%`
-
-Placeholder to get the top 3 in damage
-* `%top_[1-3]_damage%`
-* `%top_[1-3]_name%`
-
-***
-
 ### **Config.yml**
 
 ```yml
