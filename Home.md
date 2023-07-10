@@ -33,6 +33,6 @@
 ### **Support**
 
 DISCORD SUPPORT:
-https://discord.gg/JQrhDqhVrw
+https://discord.gg/4ynPWxpcVj
 
 ***
