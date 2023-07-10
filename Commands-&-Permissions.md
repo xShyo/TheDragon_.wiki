@@ -36,6 +36,14 @@ Setup: Used to configure the Ender Dragon, increase its attributes and more.
 | `/jdragon setup glowcolor <value>` | Set the glow color of the dragon.                                           | `thedragon.setup.glowcolor`  |
 | `/jdragon setup setloc egg` | Set the number of respawn crystals for the dragon.              | `thedragon.setup.setloc.egg`      |
 
+Set the color of the dragon glow set "RANDOM" to choose a random color
+"AQUA", "BLACK", "BLUE", "GRAY", "GREEN", "GOLD", "RED", "WHITE", "YELLOW", "DARK_AQUA", "DARK_BLUE", "DARK_GRAY", "DARK_GREEN", "DARK_PURPLE", "DARK_RED", "RANDOM"
+
+
+                                                                                                                                                                                                                     
+* > `glow-color: RANDOM`
+
+
 ## Commands items
 
 ***
