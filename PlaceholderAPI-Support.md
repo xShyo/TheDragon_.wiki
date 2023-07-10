@@ -7,3 +7,9 @@
 | %thedragon_top_[1-3]_name%              | Placeholder to get the top 3 in damage       |
 | %thedragon_top_[1-3]_damage%              | Placeholder to get the top 3 in damage       |
 | %thedragon_state_active%             | It will show Yes, if the event is active or show No if the event has not started yet       |
+|--------------------|------------|
+| Placeholder Time  |
+| %thedragon_time:days%             | In this placeholder you can get the countdown to the next event.       |
+| %thedragon_time:hours%             | In this placeholder you can get the countdown to the next event.       |
+| %thedragon_time:minutes%             | In this placeholder you can get the countdown to the next event.       |
+| %thedragon_time:seconds%             | In this placeholder you can get the countdown to the next event.       |
